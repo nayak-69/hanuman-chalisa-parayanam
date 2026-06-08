@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hanuman Chalisa Parayanam</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="header-container">
+        <div>
+            <h1>🚩 Hanuman Chalisa Parayanam</h1>
+            <p class="subtitle">
+                Learn • Practice • Chant Together Every Saturday
+            </p>
+        </div>
+
+        <img src="images/logo.png" alt="Logo" class="logo">
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#locations">Locations</a>
+        <a href="#gallery">Gallery</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h2>Welcome Devotees</h2>
+
+    <p>
+        Join us every Saturday for Hanuman Chalisa chanting,
+        bhajans and spiritual learning.
+    </p>
+
+    <a href="https://wa.me/919398581697" class="btn">
+        📞 Contact on WhatsApp
+    </a>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+
+    <p>
+        Hanuman Chalisa Parayanam is a devotional gathering where
+        devotees of all ages come together to learn, practice and chant
+        the Hanuman Chalisa.
+    </p>
+
+    <p>
+        Through regular chanting, bhajans and spiritual activities,
+        we encourage devotion, discipline, unity and positive values.
+    </p>
+</section>
+
+<section id="locations">
+
+    <h2>Locations</h2>
+
+    <div class="card">
+        <h3>📍 Sai Baba Temple</h3>
+        <p>Ram Reddy Nagar</p>
+        
+        <a href="https://maps.app.goo.gl/eHn7u2jUbS5rizN48?g_st=ac"
+        target="_blank"
+        c;ass="btn">
+    Open in Google Maps
+  </a>
+    </div>
+
+    <div class="card">
+        <h3>📍 Trishakti Nalla Pochamma Temple</h3>
+        <p>Venkat Reddy Nagar</p>
+    </div>
+
+    <div id="moreLocations" class="hidden-section">
+
+        <div class="card">
+            <h3>📍 Future Location</h3>
+            <p>Add New Location Here</p>
+        </div>
+
+    </div>
+
+    <button id="locationBtn" onclick="toggleLocations()" class="btn">
+        View More Locations
+    </button>
+
+</section>
+
+<section id="gallery">
+
+    <h2>Gallery</h2>
+
+    <div class="gallery">
+
+        <img src="images/photo3.jpeg" alt="" onclick="openImage(this)">
+        <img src="images/photo4.jpeg" alt="" onclick="openImage(this)">
+        <img src="images/photo5.jpeg" alt="" onclick="openImage(this)">
+
+        <div id="morePhotos" class="hidden-section photo-hidden">
+
+            <img src="images/photo4.jpg" alt="" onclick="openImage(this)">
+
+        </div>
+
+    </div>
+
+    <button id="photoBtn" onclick="togglePhotos()" class="btn">
+        View More Photos
+    </button>
+
+</section>
+
+<footer>
+    <p>📞 Contact: 9398581697</p>
+    <p>© Hanuman Chalisa Parayanam</p>
+</footer>
+
+<div id="imagePopup" class="popup">
+    <span class="close" onclick="closeImage()">&times;</span>
+    <img id="popupImg">
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
